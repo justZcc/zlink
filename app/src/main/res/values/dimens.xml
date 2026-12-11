@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 空状态卡片（手机默认值） -->
+    <dimen name="shell_card_side_margin">28dp</dimen>
+    <dimen name="shell_card_max_width">560dp</dimen>
+    <dimen name="shell_card_padding">24dp</dimen>
+    <dimen name="shell_card_title_size">20sp</dimen>
+    <dimen name="shell_card_body_size">13sp</dimen>
+    <dimen name="shell_card_button_size">15sp</dimen>
+    <dimen name="shell_card_hint_size">11sp</dimen>
+    <dimen name="shell_card_gap_body_top">10dp</dimen>
+    <dimen name="shell_card_gap_body_bottom">20dp</dimen>
+    <dimen name="shell_card_button_padding_v">12dp</dimen>
+    <dimen name="shell_card_gap_hint_top">14dp</dimen>
+</resources>

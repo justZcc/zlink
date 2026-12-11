@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZLink</string>
+    <string name="shortcut_rescan">重新扫码</string>
+    <string name="shortcut_reconnect">重连</string>
+    <string name="shortcut_keepalive">切换保活</string>
+    <string name="shortcut_logs">导出日志</string>
+</resources>

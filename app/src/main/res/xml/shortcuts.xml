@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="rescan"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_rescan">
+        <intent
+            android:action="com.zlink.android.action.RESCAN"
+            android:targetClass="com.zlink.android.shell.ShellActivity"
+            android:targetPackage="com.zlink.android" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="reconnect"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_reconnect">
+        <intent
+            android:action="com.zlink.android.action.RECONNECT"
+            android:targetClass="com.zlink.android.shell.ShellActivity"
+            android:targetPackage="com.zlink.android" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="keepalive"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_keepalive">
+        <intent
+            android:action="com.zlink.android.action.KEEPALIVE"
+            android:targetClass="com.zlink.android.shell.ShellActivity"
+            android:targetPackage="com.zlink.android" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="logs"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_logs">
+        <intent
+            android:action="com.zlink.android.action.LOGS"
+            android:targetClass="com.zlink.android.shell.ShellActivity"
+            android:targetPackage="com.zlink.android" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ZLink.Base" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#161616</item>
+        <item name="android:navigationBarColor">#161616</item>
+        <item name="android:windowBackground">#161616</item>
+    </style>
+
+    <style name="Theme.ZLink" parent="Theme.ZLink.Base" />
+
+    <!-- 深色扫码页：与官方页面同底色，避免白屏突兀 -->
+    <style name="Theme.ZLink.Scan" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#161616</item>
+        <item name="android:statusBarColor">#161616</item>
+        <item name="android:navigationBarColor">#161616</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorBackground">#161616</item>
+    </style>
+</resources>

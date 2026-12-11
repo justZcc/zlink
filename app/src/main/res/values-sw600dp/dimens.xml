@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 平板 / 大屏：卡片限宽居中，留白与字号同步放大 -->
+    <dimen name="shell_card_side_margin">72dp</dimen>
+    <dimen name="shell_card_max_width">480dp</dimen>
+    <dimen name="shell_card_padding">32dp</dimen>
+    <dimen name="shell_card_title_size">24sp</dimen>
+    <dimen name="shell_card_body_size">15sp</dimen>
+    <dimen name="shell_card_button_size">16sp</dimen>
+    <dimen name="shell_card_hint_size">12sp</dimen>
+    <dimen name="shell_card_gap_body_top">12dp</dimen>
+    <dimen name="shell_card_gap_body_bottom">24dp</dimen>
+    <dimen name="shell_card_button_padding_v">14dp</dimen>
+    <dimen name="shell_card_gap_hint_top">16dp</dimen>
+</resources>
